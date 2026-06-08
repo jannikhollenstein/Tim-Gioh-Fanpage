@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tim Gioh Fanpage</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+
+/* HERO */
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.9)),
+url("tim1.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:6rem;
+color:#00ff99;
+text-shadow:0 0 30px #00ff99;
+}
+
+.hero p{
+font-size:1.4rem;
+margin-top:10px;
+opacity:0.8;
+}
+
+/* NAV */
+nav{
+position:sticky;
+top:0;
+background:#111;
+padding:15px;
+z-index:1000;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+gap:40px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:1.1rem;
+}
+
+nav a:hover{
+color:#00ff99;
+}
+
+/* SECTIONS */
+section{
+padding:90px 10%;
+}
+
+h2{
+text-align:center;
+font-size:3rem;
+margin-bottom:50px;
+color:#00ff99;
+}
+
+/* INFO GRID */
+.info-grid{
+display:grid;
+grid-template-columns:1.2fr 1fr;
+gap:40px;
+align-items:center;
+margin-bottom:60px;
+}
+
+.info-grid img{
+width:100%;
+border-radius:20px;
+object-fit:cover;
+}
+
+/* FACT BOXES */
+.facts{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin-top:40px;
+}
+
+.fact{
+background:#151515;
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:0.3s;
+}
+
+.fact:hover{
+transform:translateY(-5px);
+}
+
+.fact h3{
+color:#00ff99;
+font-size:2rem;
+}
+
+/* SPLIT IMAGE SECTIONS */
+.split{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+align-items:center;
+margin-bottom:60px;
+}
+
+.split img{
+width:100%;
+border-radius:20px;
+}
+
+/* BIG STORY SECTION */
+.story{
+background:#111;
+padding:50px;
+border-radius:20px;
+margin-top:40px;
+line-height:1.7;
+}
+
+/* FOOTER */
+footer{
+background:#111;
+text-align:center;
+padding:40px;
+margin-top:50px;
+}
+
+@media(max-width:900px){
+
+.hero h1{font-size:3rem;}
+
+.info-grid,
+.split{
+grid-template-columns:1fr;
+}
+
+.facts{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+<h1>TIM GIOH</h1>
+<p>Streamer • Creator • Community Figure</p>
+</div>
+</header>
+
+<nav>
+<ul>
+<li><a href="#about">Über ihn</a></li>
+<li><a href="#facts">Fakten</a></li>
+<li><a href="#story">Story</a></li>
+</ul>
+</nav>
+
+<section id="about">
+<h2>Über Tim Gioh</h2>
+
+<div class="info-grid">
+
+<img src="tim2.jpg">
+
+<div>
+<p>
+Tim Gioh ist ein deutscher Content Creator, der durch Streaming,
+Gaming-Content und Social-Media-Clips bekannt geworden ist.
+Er hat sich eine aktive Community aufgebaut und ist besonders
+für seine unterhaltsamen Live-Momente bekannt.
+</p>
+
+<br>
+
+<p>
+Seine Inhalte drehen sich oft um Gaming, Reaktionen und
+Community-Interaktionen, wodurch er eine starke Fanbindung hat.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="facts">
+<h2>Fakten über ihn</h2>
+
+<div class="facts">
+
+<div class="fact">
+<h3>🎮</h3>
+<p>Gaming Content Creator</p>
+</div>
+
+<div class="fact">
+<h3>📱</h3>
+<p>Aktiv auf Social Media</p>
+</div>
+
+<div class="fact">
+<h3>💬</h3>
+<p>Starke Community</p>
+</div>
+
+</div>
+
+<div class="split">
+<img src="tim3.jpg">
+<div>
+<h3 style="color:#00ff99;font-size:2rem;">Streaming Style</h3>
+<p>
+Tim Gioh ist bekannt für spontane, lustige und oft
+community-orientierte Streams. Seine Art macht ihn
+besonders bei jungen Zuschauern beliebt.
+</p>
+</div>
+</div>
+
+<div class="split">
+<div>
+<h3 style="color:#00ff99;font-size:2rem;">Community Fokus</h3>
+<p>
+Ein großer Teil seines Erfolgs kommt durch seine aktive
+Community, die regelmäßig mit ihm interagiert und Content-Ideen liefert.
+</p>
+</div>
+<img src="tim4.jpg">
+</div>
+
+</section>
+
+<section id="story">
+<h2>Seine Story</h2>
+
+<div class="story">
+
+<p>
+Tim Gioh hat sich Schritt für Schritt als Content Creator aufgebaut.
+Am Anfang standen kleine Videos und Streams, die nach und nach
+mehr Aufmerksamkeit bekamen.
+</p>
+
+<br>
+
+<p>
+Durch virale Clips und starke Community-Unterstützung konnte er
+seine Reichweite deutlich steigern. Heute gehört er zu den
+bekannten deutschen Creator-Persönlichkeiten im Gaming-Bereich.
+</p>
+
+<br>
+
+<p>
+Sein Content bleibt dabei meist locker, unterhaltsam und
+community-nah – was ihn von vielen anderen Creators unterscheidet.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>Tim Gioh Fanpage © 2026</p>
+</footer>
+
+</body>
+</html>
